@@ -1,0 +1,8 @@
+path: D:\Research_Program\Dataset_1_screened
+train: images/train
+val: images/val
+test: images/test
+names:
+- Helmet
+- No_Helmet
+nc: 2
