@@ -1,0 +1,23 @@
+{
+  "method": "Fixed_ES_Delta_P22",
+  "seed": 2026,
+  "data": "D:\\Research_Program\\Dataset_clean_grouped_v2\\data_clean.yaml",
+  "model": "yolov8m.pt",
+  "max_epochs": 300,
+  "fixed_patience": 22,
+  "min_delta": 0.0005,
+  "stopping_protection_epochs": 50,
+  "meaningful_best_epoch": 97,
+  "best_meaningful_fitness": 0.5542613230461615,
+  "stop_epoch": 97,
+  "epochs_completed": 97,
+  "training_time_hours": 13.452871029112075,
+  "clean_test": {
+    "precision": 0.8376145302261631,
+    "recall": 0.845327879005966,
+    "map50": 0.8726308875660714,
+    "map5095": 0.5491299236676872,
+    "helmet_ap50": 0.9349662490416958,
+    "no_helmet_ap50": 0.8102955260904471
+  }
+}
