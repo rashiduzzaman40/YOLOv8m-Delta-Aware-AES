@@ -1,0 +1,7 @@
+# TEMPLATE ONLY: use original screened partitions and absolute path.
+path: D:/Research_Program/Dataset_1_screened
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names: [Helmet, No_Helmet]

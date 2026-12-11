@@ -1,0 +1,6 @@
+configuration,minimum_delta,seed_42,seed_123,seed_2026,mean_stop_epoch,sample_sd,reduction_vs_SES_percent
+SES (actual),,148,230,223,200.3,45.5,0.00
+AES (offline replay),0.0001,141,218,166,175.0,39.3,12.65
+AES (offline replay),0.0003,133,188,166,162.3,27.7,18.97
+AES (offline replay),0.0005,133,188,160,160.3,27.5,19.97
+AES (offline replay),0.0010,125,187,160,157.3,31.1,21.46

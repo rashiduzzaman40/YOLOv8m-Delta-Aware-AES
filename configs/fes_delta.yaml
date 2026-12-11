@@ -1,0 +1,15 @@
+method: FES-Delta
+method_key: fes_delta
+max_epochs: 300
+min_delta: 0.0005
+stopping_protection_epochs: 50
+standard_patience: null
+fixed_patience: 30
+adaptive_initial_patience: null
+adaptive_min_patience: null
+seeds:
+- 42
+- 123
+- 2026
+note: Descriptive summary; train.py implements the callback. Per-run YAML snapshots
+  are the actual native training arguments.

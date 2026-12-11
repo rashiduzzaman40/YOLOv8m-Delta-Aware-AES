@@ -1,0 +1,15 @@
+method: AES
+method_key: aes
+max_epochs: 300
+min_delta: 0.0005
+stopping_protection_epochs: 50
+standard_patience: null
+fixed_patience: null
+adaptive_initial_patience: 30
+adaptive_min_patience: 12
+seeds:
+- 42
+- 123
+- 2026
+note: Descriptive summary; train.py implements the callback. Per-run YAML snapshots
+  are the actual native training arguments.

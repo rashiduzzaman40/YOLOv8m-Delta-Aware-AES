@@ -1,0 +1,15 @@
+method: SES
+method_key: ses
+max_epochs: 300
+min_delta: null
+stopping_protection_epochs: null
+standard_patience: 30
+fixed_patience: null
+adaptive_initial_patience: null
+adaptive_min_patience: null
+seeds:
+- 42
+- 123
+- 2026
+note: Descriptive summary; train.py implements the callback. Per-run YAML snapshots
+  are the actual native training arguments.

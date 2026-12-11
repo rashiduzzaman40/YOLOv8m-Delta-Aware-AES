@@ -1,0 +1,5 @@
+split,images,helmet,no_helmet,instances
+train,14140,11912,11913,23825
+val,1823,1604,1560,3164
+test,1527,1348,1297,2645
+total,17490,14864,14770,29634

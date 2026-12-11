@@ -1,0 +1,9 @@
+path: D:/Research_Program/Dataset_clean_grouped_v2
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Helmet
+  1: No_Helmet
