@@ -1,0 +1,5 @@
+Records found: 12/12
+Overall: PASS (with warnings)
+WARNING SES seed 2026: 1 near-boundary decision(s) need full-precision fitness for independent replay
+
+Checks are limited to saved logs, metadata, configuration and accessible file hashes. No weights are evaluated; YAML hash alone does not establish image-level integrity. Summary and paired tables are withheld on errors.

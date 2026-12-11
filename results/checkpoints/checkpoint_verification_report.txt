@@ -1,0 +1,17 @@
+Best checkpoint verification
+PyTorch: 2.11.0+cu128
+Root: D:\Research_Program\runs\screened_dataset1_yolov8m\train
+Checkpoints successfully loaded: 12/12
+Seed 42: SES vs fes_delta: IDENTICAL_STATE; same file=False
+Seed 42: SES vs aes: IDENTICAL_STATE; same file=False
+Seed 42: SES vs fixed22_delta: IDENTICAL_STATE; same file=False
+Seed 123: SES vs fes_delta: IDENTICAL_STATE; same file=False
+Seed 123: SES vs aes: IDENTICAL_STATE; same file=False
+Seed 123: SES vs fixed22_delta: IDENTICAL_STATE; same file=False
+Seed 2026: SES vs fes_delta: IDENTICAL_STATE; same file=False
+Seed 2026: SES vs aes: IDENTICAL_STATE; same file=False
+Seed 2026: SES vs fixed22_delta: IDENTICAL_STATE; same file=False
+Identical model-state and class comparisons: 9/9
+Overall: ALL MATCH
+Scope: exact stored tensor values, names, shapes, dtypes and model class; no test inference or architecture equivalence proof.
+Stored epoch may be -1 after checkpoint stripping. Do not use it to infer best epoch.

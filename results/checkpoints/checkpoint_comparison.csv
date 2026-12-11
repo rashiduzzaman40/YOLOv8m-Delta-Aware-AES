@@ -1,0 +1,10 @@
+﻿seed,reference,method,same_file,same_model_state,same_model_class,status
+42,ses,fes_delta,False,True,True,IDENTICAL_STATE
+42,ses,aes,False,True,True,IDENTICAL_STATE
+42,ses,fixed22_delta,False,True,True,IDENTICAL_STATE
+123,ses,fes_delta,False,True,True,IDENTICAL_STATE
+123,ses,aes,False,True,True,IDENTICAL_STATE
+123,ses,fixed22_delta,False,True,True,IDENTICAL_STATE
+2026,ses,fes_delta,False,True,True,IDENTICAL_STATE
+2026,ses,aes,False,True,True,IDENTICAL_STATE
+2026,ses,fixed22_delta,False,True,True,IDENTICAL_STATE

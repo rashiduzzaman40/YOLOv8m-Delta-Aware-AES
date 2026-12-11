@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Offline replay of the adaptive patience schedule at alternative minimum improvement thresholds, using screened SES validation traces.}
+\label{tab:delta_sensitivity}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+$\Delta$ & Seed 42 & Seed 123 & Seed 2026 & Mean $\pm$ SD & Reduction (\%) \\
+\midrule
+0.0000 & 116 & 155 & 167 & $146.00 \pm 26.66$ & 4.37 \\
+0.0001 & 116 & 155 & 167 & $146.00 \pm 26.66$ & 4.37 \\
+0.0003 & 116 & 154 & 167 & $145.67 \pm 26.50$ & 4.59 \\
+0.0005 & 110 & 154 & 167 & $143.67 \pm 29.87$ & 5.90 \\
+0.0010 & 108 & 142 & 155 & $135.00 \pm 24.27$ & 11.57 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\footnotesize Reduction relative to measured SES mean. Alternative thresholds are replay estimates from rounded fitness, not independent training runs. The selected threshold 0.0005 reproduces the measured AES stopping epochs.\par}
+\end{table*}

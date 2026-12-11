@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Seed-wise training efficiency and screened test performance for the four stopping configurations.}
+\label{tab:seedwise_results}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Seed & Epochs & Time (h) & Precision & Recall & mAP$_{50}$ & mAP$_{50:95}$ \\
+\midrule
+SES & 42 & 121 & 16.61 & 0.8208 & 0.8485 & 0.8592 & 0.5346 \\
+FES-$\Delta$ & 42 & 114 & 15.34 & 0.8208 & 0.8485 & 0.8592 & 0.5346 \\
+AES & 42 & 110 & 15.17 & 0.8208 & 0.8485 & 0.8592 & 0.5346 \\
+Fixed-22-$\Delta$ & 42 & 106 & 14.62 & 0.8208 & 0.8485 & 0.8592 & 0.5346 \\
+SES & 123 & 162 & 22.15 & 0.8277 & 0.8387 & 0.8618 & 0.5422 \\
+FES-$\Delta$ & 123 & 161 & 22.50 & 0.8277 & 0.8387 & 0.8618 & 0.5422 \\
+AES & 123 & 154 & 21.45 & 0.8277 & 0.8387 & 0.8618 & 0.5422 \\
+Fixed-22-$\Delta$ & 123 & 153 & 21.11 & 0.8277 & 0.8387 & 0.8618 & 0.5422 \\
+SES & 2026 & 175 & 24.14 & 0.8352 & 0.8426 & 0.8590 & 0.5371 \\
+FES-$\Delta$ & 2026 & 175 & 24.48 & 0.8352 & 0.8426 & 0.8590 & 0.5371 \\
+AES & 2026 & 167 & 23.56 & 0.8352 & 0.8426 & 0.8590 & 0.5371 \\
+Fixed-22-$\Delta$ & 2026 & 167 & 23.61 & 0.8352 & 0.8426 & 0.8590 & 0.5371 \\
+\bottomrule
+\end{tabular}
+\end{table*}

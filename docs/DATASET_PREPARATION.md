@@ -1,0 +1,5 @@
+# Original dataset preparation scripts
+
+The six scripts in `dataset_preparation/` are preserved without changes from P_Publish.zip. They have not been executed in this merge. Most use `D:\Research_Program`; some expect Dataset 2 as well as Dataset 1. Inspect their inputs/outputs and adapt paths on a working copy before execution. In particular, `prepare_dataset_1_screened.py` consumes the original `near_duplicate_candidates.csv` at the project root, not the filtered candidate table supplied here. It writes a screening-exclusions manifest during preparation. Do not run it over an existing screened dataset merely to regenerate evidence. `final_dataset_audit.py` expects both screened datasets.
+
+The exclusion manifest and final candidate/error reports are now included. Missing: complete retained-image manifest, upstream grouping/cleaning details if not included, and source images. The supplied `review_manifest_original.csv` has blank manual-decision fields; preserve actual completed review records if available. Source dataset is credited in `data/dataset_instructions.md`. The dataset images are not redistributed.
