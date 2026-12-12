@@ -1,0 +1,25 @@
+method,seed,evaluation,stop_epoch,status,available_SES_epochs,SES_peak_epoch,SES_peak_fitness,best_recorded_fitness_at_stop,first_epoch_of_retained_peak,fitness_loss_vs_SES,full_SES_peak_retained,meaningful_best_epoch,meaningful_best_fitness,epochs_saved_vs_SES,reduction_vs_SES_pct,measured_custom_stop_epoch
+SES (measured),42,measured,121,measured_SES,121,91,0.54029,0.54029,91,0.0,True,,,0,0.0,
+Fixed-10-Delta,42,offline_replay,54,patience,121,91,0.54029,0.53583,44,0.00446,False,44,0.53583,67,55.371900826446286,
+Fixed-15-Delta,42,offline_replay,78,patience,121,91,0.54029,0.53933,73,0.00096,False,63,0.53909,43,35.53719008264463,
+Fixed-20-Delta,42,offline_replay,83,patience,121,91,0.54029,0.53954,82,0.00075,False,63,0.53909,38,31.40495867768595,
+Fixed-22-Delta,42,offline_replay,106,patience,121,91,0.54029,0.54029,91,0.0,True,84,0.53993,15,12.396694214876034,106
+Fixed-25-Delta,42,offline_replay,109,patience,121,91,0.54029,0.54029,91,0.0,True,84,0.53993,12,9.917355371900827,
+Fixed-30-Delta,42,offline_replay,114,patience,121,91,0.54029,0.54029,91,0.0,True,84,0.53993,7,5.785123966942149,114
+AES,42,offline_replay,110,patience,121,91,0.54029,0.54029,91,0.0,True,84,0.53993,11,9.090909090909092,110
+SES (measured),123,measured,162,measured_SES,162,132,0.5428,0.5428,132,0.0,True,,,0,0.0,
+Fixed-10-Delta,123,offline_replay,50,patience,162,132,0.5428,0.53352,46,0.00928,False,35,0.53335,112,69.1358024691358,
+Fixed-15-Delta,123,offline_replay,50,patience,162,132,0.5428,0.53352,46,0.00928,False,35,0.53335,112,69.1358024691358,
+Fixed-20-Delta,123,offline_replay,151,patience,162,132,0.5428,0.5428,132,0.0,True,131,0.54267,11,6.790123456790123,
+Fixed-22-Delta,123,offline_replay,153,patience,162,132,0.5428,0.5428,132,0.0,True,131,0.54267,9,5.555555555555555,153
+Fixed-25-Delta,123,offline_replay,156,patience,162,132,0.5428,0.5428,132,0.0,True,131,0.54267,6,3.7037037037037033,
+Fixed-30-Delta,123,offline_replay,161,patience,162,132,0.5428,0.5428,132,0.0,True,131,0.54267,1,0.6172839506172839,161
+AES,123,offline_replay,154,patience,162,132,0.5428,0.5428,132,0.0,True,131,0.54267,8,4.938271604938271,154
+SES (measured),2026,measured,175,measured_SES,175,145,0.54999,0.54999,145,0.0,True,,,0,0.0,
+Fixed-10-Delta,2026,offline_replay,59,patience,175,145,0.54999,0.54009,58,0.0099,False,49,0.53986,116,66.28571428571428,
+Fixed-15-Delta,2026,offline_replay,64,patience,175,145,0.54999,0.54027,63,0.00972,False,49,0.53986,111,63.42857142857142,
+Fixed-20-Delta,2026,offline_replay,165,patience,175,145,0.54999,0.54999,145,0.0,True,145,0.54999,10,5.714285714285714,
+Fixed-22-Delta,2026,offline_replay,167,patience,175,145,0.54999,0.54999,145,0.0,True,145,0.54999,8,4.571428571428571,167
+Fixed-25-Delta,2026,offline_replay,170,patience,175,145,0.54999,0.54999,145,0.0,True,145,0.54999,5,2.857142857142857,
+Fixed-30-Delta,2026,offline_replay,175,patience,175,145,0.54999,0.54999,145,0.0,True,145,0.54999,0,0.0,175
+AES,2026,offline_replay,167,patience,175,145,0.54999,0.54999,145,0.0,True,145,0.54999,8,4.571428571428571,167

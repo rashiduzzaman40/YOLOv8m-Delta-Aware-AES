@@ -1,0 +1,31 @@
+Fixed-patience sensitivity analysis — offline replay
+Source archive SHA-256: fcc90d17871368e9b4fc7fa1b19f846c7dc50fbd76a2a135bebfc06d260f0ec4
+Seeds: (42, 123, 2026); delta=0.0005; protection=50; budget=300.
+21 replay evaluations + 3 measured SES reference rows.
+Strict meaningful improvement: fitness > best + delta. The raw highest recorded fitness is distinct from the meaningful best.
+Validation: archive integrity; metadata, epoch sequences and fitness columns; common dataset YAML and pretrained hashes.
+Dataset YAML hash is not a hash of the full dataset.
+Fixed-22-Delta, seed 42: replay = measured epoch 106; shared fitness trace matches.
+Fixed-30-Delta, seed 42: replay = measured epoch 114; shared fitness trace matches.
+AES, seed 42: replay = measured epoch 110; shared fitness trace matches.
+Fixed-22-Delta, seed 123: replay = measured epoch 153; shared fitness trace matches.
+Fixed-30-Delta, seed 123: replay = measured epoch 161; shared fitness trace matches.
+AES, seed 123: replay = measured epoch 154; shared fitness trace matches.
+Fixed-22-Delta, seed 2026: replay = measured epoch 167; shared fitness trace matches.
+Fixed-30-Delta, seed 2026: replay = measured epoch 175; shared fitness trace matches.
+AES, seed 2026: replay = measured epoch 167; shared fitness trace matches.
+All nine measured custom stopping epochs match replay.
+Unresolved replays are not extrapolated; aggregate means are blank unless all three seeds resolve.
+Recorded precision only; no new training, checkpoint selection, test evaluation or timing measurement.
+Fitness loss uses the SES peak minus the maximum recorded fitness up to the replay stop, on a 0–1 scale.
+Retention does not prove identical test accuracy or checkpoint weights for untrained settings.
+
+Method | mean epochs | mean fitness loss | peak retained (seeds)
+SES (measured) | 152.66666666666666 | 0.0 | 3/3
+Fixed-10-Delta | 54.333333333333336 | 0.00788 | 0/3
+Fixed-15-Delta | 64 | 0.006653333333333333 | 0/3
+Fixed-20-Delta | 133 | 0.00025 | 2/3
+Fixed-22-Delta | 142 | 0.0 | 3/3
+Fixed-25-Delta | 145 | 0.0 | 3/3
+Fixed-30-Delta | 150 | 0.0 | 3/3
+AES | 143.66666666666666 | 0.0 | 3/3

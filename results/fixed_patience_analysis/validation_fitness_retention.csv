@@ -1,0 +1,25 @@
+method,seed,status,stop_epoch,SES_peak_epoch,SES_peak_fitness,best_recorded_fitness_at_stop,fitness_loss_vs_SES,full_SES_peak_retained
+SES (measured),42,measured_SES,121,91,0.54029,0.54029,0.0,True
+Fixed-10-Delta,42,patience,54,91,0.54029,0.53583,0.00446,False
+Fixed-15-Delta,42,patience,78,91,0.54029,0.53933,0.00096,False
+Fixed-20-Delta,42,patience,83,91,0.54029,0.53954,0.00075,False
+Fixed-22-Delta,42,patience,106,91,0.54029,0.54029,0.0,True
+Fixed-25-Delta,42,patience,109,91,0.54029,0.54029,0.0,True
+Fixed-30-Delta,42,patience,114,91,0.54029,0.54029,0.0,True
+AES,42,patience,110,91,0.54029,0.54029,0.0,True
+SES (measured),123,measured_SES,162,132,0.5428,0.5428,0.0,True
+Fixed-10-Delta,123,patience,50,132,0.5428,0.53352,0.00928,False
+Fixed-15-Delta,123,patience,50,132,0.5428,0.53352,0.00928,False
+Fixed-20-Delta,123,patience,151,132,0.5428,0.5428,0.0,True
+Fixed-22-Delta,123,patience,153,132,0.5428,0.5428,0.0,True
+Fixed-25-Delta,123,patience,156,132,0.5428,0.5428,0.0,True
+Fixed-30-Delta,123,patience,161,132,0.5428,0.5428,0.0,True
+AES,123,patience,154,132,0.5428,0.5428,0.0,True
+SES (measured),2026,measured_SES,175,145,0.54999,0.54999,0.0,True
+Fixed-10-Delta,2026,patience,59,145,0.54999,0.54009,0.0099,False
+Fixed-15-Delta,2026,patience,64,145,0.54999,0.54027,0.00972,False
+Fixed-20-Delta,2026,patience,165,145,0.54999,0.54999,0.0,True
+Fixed-22-Delta,2026,patience,167,145,0.54999,0.54999,0.0,True
+Fixed-25-Delta,2026,patience,170,145,0.54999,0.54999,0.0,True
+Fixed-30-Delta,2026,patience,175,145,0.54999,0.54999,0.0,True
+AES,2026,patience,167,145,0.54999,0.54999,0.0,True

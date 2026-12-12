@@ -1,0 +1,43 @@
+Component-level factorial ablation — offline replay
+Archive SHA-256: fcc90d17871368e9b4fc7fa1b19f846c7dc50fbd76a2a135bebfc06d260f0ec4
+Seeds: (42, 123, 2026); SES measured epochs: {42: 121, 123: 162, 2026: 175}; 24 factorial replay evaluations.
+Schedule anchor fixed at 50 regardless of protection gate. Gate disabled permits stopping from epoch 1.
+Strict improvement criterion fitness > best + delta for ALL custom policies, including zero-delta; A1 is not native SES.
+Nine measured custom stops checked (FES, AES, Fixed-22); Fixed-22 is external to the factorial design.
+fes_delta seed 42: replay = measured 114; shared recorded trace matches.
+aes seed 42: replay = measured 110; shared recorded trace matches.
+fixed22_delta seed 42: replay = measured 106; shared recorded trace matches.
+fes_delta seed 123: replay = measured 161; shared recorded trace matches.
+aes seed 123: replay = measured 154; shared recorded trace matches.
+fixed22_delta seed 123: replay = measured 153; shared recorded trace matches.
+fes_delta seed 2026: replay = measured 175; shared recorded trace matches.
+aes seed 2026: replay = measured 167; shared recorded trace matches.
+fixed22_delta seed 2026: replay = measured 167; shared recorded trace matches.
+Common dataset YAML and pretrained hashes; YAML hash does not establish image-level identity.
+Unresolved stops remain blank and no aggregate mean is reported for incomplete groups.
+Peak retention is relative to observed SES traces at saved precision, not a global optimum or evidence of identical checkpoints/test accuracy.
+No new training, timing, test evaluation or inference beyond observed traces.
+
+Config | mean epochs | mean fitness loss | full peak retained
+A1 | 152.66666666666666 | 0.0 | 3/3
+A2 | 152.66666666666666 | 0.0 | 3/3
+A3 | 150 | 0.0 | 3/3
+A4 | 150 | 0.0 | 3/3
+A5 | 146 | 0.0 | 3/3
+A6 | 146 | 0.0 | 3/3
+A7 | 143.66666666666666 | 0.0 | 3/3
+A8 | 143.66666666666666 | 0.0 | 3/3
+
+Component contrasts: off minus on epochs (positive = savings)
+adaptive_patience A1->A5: 6.666666666666667
+adaptive_patience A2->A6: 6.666666666666667
+adaptive_patience A3->A7: 6.333333333333333
+adaptive_patience A4->A8: 6.333333333333333
+positive_delta A1->A3: 2.6666666666666665
+positive_delta A2->A4: 2.6666666666666665
+positive_delta A5->A7: 2.3333333333333335
+positive_delta A6->A8: 2.3333333333333335
+protection_gate A1->A2: 0
+protection_gate A3->A4: 0
+protection_gate A5->A6: 0
+protection_gate A7->A8: 0

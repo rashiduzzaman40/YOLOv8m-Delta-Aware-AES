@@ -1,0 +1,13 @@
+component,off_config,on_config,resolved_pairs,total_pairs,mean_epochs_saved,mean_fitness_change
+adaptive_patience,A1,A5,3,3,6.666666666666667,0.0
+adaptive_patience,A2,A6,3,3,6.666666666666667,0.0
+adaptive_patience,A3,A7,3,3,6.333333333333333,0.0
+adaptive_patience,A4,A8,3,3,6.333333333333333,0.0
+positive_delta,A1,A3,3,3,2.6666666666666665,0.0
+positive_delta,A2,A4,3,3,2.6666666666666665,0.0
+positive_delta,A5,A7,3,3,2.3333333333333335,0.0
+positive_delta,A6,A8,3,3,2.3333333333333335,0.0
+protection_gate,A1,A2,3,3,0,0.0
+protection_gate,A3,A4,3,3,0,0.0
+protection_gate,A5,A6,3,3,0,0.0
+protection_gate,A7,A8,3,3,0,0.0
